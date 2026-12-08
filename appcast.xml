@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Winder Changelog</title>
+    <link>https://raw.githubusercontent.com/nickdpi/winder-dist/main/appcast.xml</link>
+    <description>Winder release feed (own key, D5-independent)</description>
+    <language>en</language>
+    <item>
+      <title>Winder 1.9.7.dev6</title>
+      <pubDate>Mon, 07 Dec 2026 21:01:35 -0600</pubDate>
+      <sparkle:version>122</sparkle:version>
+      <sparkle:shortVersionString>1.9.7.dev6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Winder 1.9.7.dev6 — cursor auto-recovery + CLI prog-name fix.]]></description>
+      <enclosure url="https://github.com/nickdpi/winder-dist/releases/download/v1.9.7.dev6/Winder-1.9.7.dev6.zip" sparkle:version="122" sparkle:shortVersionString="1.9.7.dev6" length="52958590" type="application/octet-stream" sparkle:edSignature="lwYxLmqAIMZ34lhsExTAZ7mLHJO6SPX9nWIp4uMiLuBubNp1yzgMwtkS5KMgLnTCA0Z4ekvDIm8cH5fggzRaCw=="/>
+    </item>
+  </channel>
+</rss>
